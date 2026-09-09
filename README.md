@@ -1,7 +1,6 @@
 # Hola 👋
 
-¡Bienvenido/a a mi perfil! Soy Dubi, desarrollador apasionado por crear soluciones web y aprender nuevas tecnologías. Aquí tienes un resumen bonito y claro de los lenguajes y tecnologías que uso en mis proyectos.
-
+¡Bienvenido/a a mi perfil! Soy Dubi, desarrollador apasionado por crear soluciones web y aprender nuevas tecnologías.
 ---
 
 ## 🛠️ Lenguajes y tecnologías
