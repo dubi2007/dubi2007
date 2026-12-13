@@ -8,11 +8,13 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
 
 ## Proyectos
 
-**Software**
+### Software
 
-- **[MPB Consultoría](https://github.com/dubi2007/mpb-consultoria-platform)** · Plataforma de formación y comercio electrónico con catálogo, carrito, panel de administración y flujo de pagos. `Next.js` · `Supabase`
-- **[Faynshteyn Jurídico](https://github.com/dubi2007/banca_abogados)** · Web institucional bilingüe con directorio filtrable, páginas de especialidades y formulario de contacto. `Next.js` · `TypeScript`
-- **[Notas App](https://github.com/dubi2007/notap-app)** · Aplicación móvil para consultar notas y autorizar sesiones web con códigos QR. `React Native` · `Expo`
+<a href="https://github.com/dubi2007/mpb-consultoria-platform"><img src="./assets/projects/card-mpb.svg" width="880" alt="MPB Consultoría: Catálogo de cursos, carrito, pagos y panel de administración. Next.js  ·  Supabase"></a>
+
+<a href="https://github.com/dubi2007/banca_abogados"><img src="./assets/projects/card-faynshteyn.svg" width="880" alt="Faynshteyn Jurídico: Directorio filtrable, especialidades y formulario de contacto. Next.js  ·  TypeScript"></a>
+
+<a href="https://github.com/dubi2007/notap-app"><img src="./assets/projects/card-notas.svg" width="880" alt="Notas App: Consulta de notas y autorización de sesiones web por QR. React Native  ·  Expo"></a>
 
 ### Portafolio en cifras
 
