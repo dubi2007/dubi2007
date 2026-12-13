@@ -38,26 +38,33 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
 ## Stack técnico
 
 
-### Machine Learning y análisis
+### 01 · Machine Learning y análisis
 
-![Python, R, PyTorch, scikit-learn](https://skillicons.dev/icons?i=py,r,pytorch,sklearn&theme=dark&perline=7)
+<img height="36" src="https://skillicons.dev/icons?i=py,r,pytorch,sklearn&theme=dark&perline=7" alt="Python, R, PyTorch, scikit-learn">
 
-- **Modelado:** Python y R; scikit-learn, PyTorch y Hugging Face Transformers. Aplicaciones con BERT, Random Forest, HistGradientBoosting y Lasso.
-- **Datos y visualización:** pandas, NumPy, Plotly, Streamlit y Shiny. En SIGEA, mapas de atención y visualización de embeddings para interpretar las predicciones.
+**Modelado** · Python y R; scikit-learn, PyTorch y Hugging Face Transformers. Aplicaciones con BERT, Random Forest, HistGradientBoosting y Lasso.
 
-### Bases de datos e ingeniería de datos
+**Datos y visualización** · pandas, NumPy, Plotly, Streamlit y Shiny. En SIGEA, mapas de atención y visualización de embeddings para interpretar las predicciones.
 
-![PostgreSQL, MySQL, SQLite, Supabase y Google Cloud](https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,gcp&theme=dark&perline=7)
+---
 
-- **SQL y almacenes de datos:** BigQuery, PostgreSQL, MySQL, SQL Server y SQLite.
-- **Integración y BI:** ETL/ELT, validación de datos, deduplicación, modelado dimensional, Power BI y Power Query.
+### 02 · Bases de datos e ingeniería de datos
 
-### Desarrollo web
+<img height="36" src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,gcp&theme=dark&perline=7" alt="PostgreSQL, MySQL, SQLite, Supabase y Google Cloud">
 
-![TypeScript, JavaScript, React, Next.js, Node.js y Tailwind CSS](https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind&theme=dark&perline=7)
+**SQL y almacenes de datos** · BigQuery, PostgreSQL, MySQL, SQL Server y SQLite.
 
-- **Aplicaciones:** TypeScript, JavaScript, React, Next.js y Node.js; APIs REST e integración con Supabase.
-- **Interfaz y despliegue:** HTML, CSS, Tailwind CSS, Git y Vercel.
+**Integración y BI** · ETL/ELT, validación de datos, deduplicación, modelado dimensional, Power BI y Power Query.
+
+---
+
+### 03 · Desarrollo web
+
+<img height="36" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind&theme=dark&perline=7" alt="TypeScript, JavaScript, React, Next.js, Node.js y Tailwind CSS">
+
+**Aplicaciones** · TypeScript, JavaScript, React, Next.js y Node.js; APIs REST e integración con Supabase.
+
+**Interfaz y despliegue** · HTML, CSS, Tailwind CSS, Git y Vercel.
 
 <sub>También he trabajado con Java, Kotlin, C#, SAS, Astro, React Native, Expo, Jetpack Compose y ASP.NET.</sub>
 
