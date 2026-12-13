@@ -1,5 +1,7 @@
 # Jack Inga
 
+![Portada del portafolio técnico de Jack Inga](./assets/profile/profile-cover.svg)
+
 **Desarrollo full stack · Ingeniería de datos · Machine learning**
 
 Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gusta construir el recorrido completo: desde la aplicación que recoge los datos hasta el tablero o modelo que los convierte en algo útil.
