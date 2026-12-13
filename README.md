@@ -1,4 +1,4 @@
-# Jack Inga
+
 
 ![Portada de Jack Inga con Perry el ornitorrinco](./assets/profile/profile-cover-perry.svg)
 
