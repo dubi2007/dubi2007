@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="246" viewBox="0 0 960 246" role="img" aria-labelledby="heading description">
+<title id="heading">GitHub: perfil público y lenguajes</title><desc id="description">19 repositorios públicos y 6 proyectos destacados. Repositorios por lenguaje principal: TypeScript 8, JavaScript 3, Python 2, HTML 2 y R 1. Corte del 13 de diciembre de 2026.</desc>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect x="1" y="1" width="489" height="244" rx="15" fill="#101d32" stroke="#38516d"/>
+<rect x="505" y="1" width="454" height="244" rx="15" fill="#101d32" stroke="#38516d"/>
+<text x="34" y="50" font-size="23" font-weight="700" fill="#91eedb">Perfil público</text>
+<text x="34" y="126" font-size="52" font-weight="700" fill="#f3f7ff">19</text>
+<text x="158" y="124" font-size="20" fill="#d4e1f2">repositorios públicos</text>
+<text x="34" y="190" font-size="52" font-weight="700" fill="#f3f7ff">06</text>
+<text x="158" y="188" font-size="20" fill="#d4e1f2">proyectos destacados</text>
+<text x="34" y="224" font-size="13" fill="#b6c5d9">Corte: 13 dic 2026 · Fuente: GitHub</text>
+<text x="540" y="50" font-size="23" font-weight="700" fill="#91eedb">Lenguaje principal</text>
+<text x="540" y="94" fill="#e1e9f5" font-size="16">TypeScript</text><rect x="658" y="81" width="206" height="12" rx="6" fill="#273951"/><rect x="658" y="81" width="206" height="12" rx="6" fill="#5fa4ff"/><text x="887" y="94" fill="#e1e9f5" font-size="16">8</text><text x="540" y="121" fill="#e1e9f5" font-size="16">JavaScript</text><rect x="658" y="108" width="206" height="12" rx="6" fill="#273951"/><rect x="658" y="108" width="77.25" height="12" rx="6" fill="#f5cf68"/><text x="887" y="121" fill="#e1e9f5" font-size="16">3</text><text x="540" y="148" fill="#e1e9f5" font-size="16">Python</text><rect x="658" y="135" width="206" height="12" rx="6" fill="#273951"/><rect x="658" y="135" width="51.5" height="12" rx="6" fill="#72c6e6"/><text x="887" y="148" fill="#e1e9f5" font-size="16">2</text><text x="540" y="175" fill="#e1e9f5" font-size="16">HTML</text><rect x="658" y="162" width="206" height="12" rx="6" fill="#273951"/><rect x="658" y="162" width="51.5" height="12" rx="6" fill="#ff9b7b"/><text x="887" y="175" fill="#e1e9f5" font-size="16">2</text><text x="540" y="202" fill="#e1e9f5" font-size="16">R</text><rect x="658" y="189" width="206" height="12" rx="6" fill="#273951"/><rect x="658" y="189" width="25.75" height="12" rx="6" fill="#9eaaff"/><text x="887" y="202" fill="#e1e9f5" font-size="16">1</text>
+<text x="540" y="224" font-size="13" fill="#b6c5d9">Repositorios públicos en cada categoría mostrada</text>
+</g></svg>
