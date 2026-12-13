@@ -10,11 +10,25 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
 
 ### Software
 
-<a href="https://github.com/dubi2007/mpb-consultoria-platform"><img src="./assets/projects/card-mpb.svg" width="880" alt="MPB Consultoría: Catálogo de cursos, carrito, pagos y panel de administración. Next.js  ·  Supabase"></a>
-
-<a href="https://github.com/dubi2007/banca_abogados"><img src="./assets/projects/card-faynshteyn.svg" width="880" alt="Faynshteyn Jurídico: Directorio filtrable, especialidades y formulario de contacto. Next.js  ·  TypeScript"></a>
-
-<a href="https://github.com/dubi2007/notap-app"><img src="./assets/projects/card-notas.svg" width="880" alt="Notas App: Consulta de notas y autorización de sesiones web por QR. React Native  ·  Expo"></a>
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <p><strong><a href="https://github.com/dubi2007/mpb-consultoria-platform">MPB Consultoría</a></strong></p>
+      <p>Catálogo de cursos, carrito, pagos y panel de administración.</p>
+      <p><code>Next.js</code> · <code>Supabase</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <p><strong><a href="https://github.com/dubi2007/banca_abogados">Faynshteyn Jurídico</a></strong></p>
+      <p>Directorio filtrable, especialidades y formulario de contacto.</p>
+      <p><code>Next.js</code> · <code>TypeScript</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <p><strong><a href="https://github.com/dubi2007/notap-app">Notas App</a></strong></p>
+      <p>Consulta de notas y autorización de sesiones web por QR.</p>
+      <p><code>React Native</code> · <code>Expo</code></p>
+    </td>
+  </tr>
+</table>
 
 ### Portafolio en cifras
 
