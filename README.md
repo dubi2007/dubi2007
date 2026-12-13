@@ -40,7 +40,35 @@ BigQuery · Power BI · Power Query · pandas · scikit-learn · Streamlit · Sh
 
 ## Actividad de GitHub · 28 días
 
-<img src="./assets/radar-repositorios.svg" width="960" alt="Radar de repositorios: actividad semanal, actividad por proyecto, líneas cambiadas, pull requests, colaboración, historial, estado de verificaciones y disponibilidad de datos geográficos. El detalle está disponible debajo.">
+*Faynshteyn Jurídico · 16 nov–13 dic 2026 (Lima). Cuadrícula basada en la plantilla de OSS Insight, con tarjetas locales porque el servicio en vivo dejó de funcionar.*
+
+| Repository Activity Trends | Collaborative Productivity - Last 28 days |
+| ----------- | ----------- |
+|<img src="./assets/ossinsight/actividad.svg" alt="actividad" width="442" />|<img src="./assets/ossinsight/productividad.svg" alt="productividad" width="442" />|
+
+| Repository Performance Stats - Last 28 days | Active Contributors - Last 28 days |
+| ----------- | ----------- |
+|<img src="./assets/ossinsight/estado.svg" alt="estado" width="442" />|<img src="./assets/ossinsight/contribuidores.svg" alt="contribuidores" width="442" />|
+
+| Star Geographic Distribution | Star History |
+| ----------- | ----------- |
+|<img src="./assets/ossinsight/geografia.svg" alt="geografia" width="442" />|<img src="./assets/ossinsight/historico-estrellas.svg" alt="historico estrellas" width="442" />|
+
+| Company Affiliation | Lines of Code Changes |
+| ----------- | ----------- |
+|<img src="./assets/ossinsight/afiliaciones.svg" alt="afiliaciones" width="442" />|<img src="./assets/ossinsight/lineas.svg" alt="lineas" width="442" />|
+
+| Pull Request Size | Pull Request Lifecycle |
+| ----------- | ----------- |
+|<img src="./assets/ossinsight/tamano-pr.svg" alt="tamano pr" width="442" />|<img src="./assets/ossinsight/ciclo-pr.svg" alt="ciclo pr" width="442" />|
+
+| Currently Working On - Last 28 days | Top Active Contributors - Last 28 Days |
+| ----------- | ----------- |
+|<img src="./assets/ossinsight/proyectos.svg" alt="proyectos" width="442" />|<img src="./assets/ossinsight/autores.svg" alt="autores" width="442" />|
+
+| Repository Annual Ranking | Find More |
+| ----------- | ----------- |
+|<img src="./assets/ossinsight/ranking.svg" alt="ranking" width="442" />|<img src="./assets/ossinsight/fuente.svg" alt="Fuentes de los datos" width="442" />|
 
 <details>
 <summary><strong>Ver datos y fuentes del radar</strong></summary>
