@@ -1,6 +1,6 @@
 # Jack Inga
 
-![Portada del portafolio técnico de Jack Inga](./assets/profile/profile-cover.svg)
+![Portada de Jack Inga con Perry el ornitorrinco](./assets/profile/profile-cover-perry.svg)
 
 **Desarrollo full stack · Ingeniería de datos · Machine learning**
 
