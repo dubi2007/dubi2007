@@ -37,18 +37,25 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
 
 ## Stack técnico
 
-**Lenguajes**  
-![TypeScript, JavaScript, Python, R, Java, Kotlin y C#](https://skillicons.dev/icons?i=ts,js,py,r,java,kotlin,cs&theme=dark&perline=7)  
-TypeScript · JavaScript · Python · SQL · R · Java · Kotlin · C# · SAS
+### Machine Learning y análisis
 
-**Web y móvil**  
-![React, Next.js, Astro, HTML, CSS y Tailwind CSS](https://skillicons.dev/icons?i=react,nextjs,astro,html,css,tailwind&theme=dark&perline=7)  
-React · Next.js · Astro · HTML · CSS · Tailwind CSS · React Native · Expo · Jetpack Compose
+![Python, R, PyTorch, scikit-learn](https://skillicons.dev/icons?i=py,r,pytorch,sklearn&theme=dark&perline=7)
 
-**Backend y bases de datos**  
-![Node.js, .NET, Supabase, PostgreSQL, MySQL y SQLite](https://skillicons.dev/icons?i=nodejs,dotnet,supabase,postgres,mysql,sqlite&theme=dark&perline=7)  
-Node.js · ASP.NET · Supabase · PostgreSQL · MySQL · SQL Server · SQLite
+- **Modelado:** Python y R; scikit-learn, PyTorch y Hugging Face Transformers. Aplicaciones con BERT, Random Forest, HistGradientBoosting y Lasso.
+- **Datos y visualización:** pandas, NumPy, Plotly, Streamlit y Shiny. En SIGEA, mapas de atención y visualización de embeddings para interpretar las predicciones.
 
-**Datos, BI y nube**  
-![Google Cloud, scikit-learn, Vercel y Git](https://skillicons.dev/icons?i=gcp,sklearn,vercel,git&theme=dark&perline=7)  
-BigQuery · Power BI · Power Query · pandas · scikit-learn · Streamlit · Shiny · Google Cloud · Vercel · Git
+### Bases de datos e ingeniería de datos
+
+![PostgreSQL, MySQL, SQLite, Supabase y Google Cloud](https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,gcp&theme=dark&perline=7)
+
+- **SQL y almacenes de datos:** BigQuery, PostgreSQL, MySQL, SQL Server y SQLite.
+- **Integración y BI:** ETL/ELT, validación de datos, deduplicación, modelado dimensional, Power BI y Power Query.
+
+### Desarrollo web
+
+![TypeScript, JavaScript, React, Next.js, Node.js y Tailwind CSS](https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind&theme=dark&perline=7)
+
+- **Aplicaciones:** TypeScript, JavaScript, React, Next.js y Node.js; APIs REST e integración con Supabase.
+- **Interfaz y despliegue:** HTML, CSS, Tailwind CSS, Git y Vercel.
+
+<sub>También he trabajado con Java, Kotlin, C#, SAS, Astro, React Native, Expo, Jetpack Compose y ASP.NET.</sub>
