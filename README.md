@@ -1,6 +1,8 @@
 
 
-![Portada de Jack Inga con Perry y las siluetas de Phineas y Ferb](./assets/profile/profile-cover-danville.svg)
+![Portada de Jack Inga con Perry, el Agente P](./assets/profile/profile-cover-agente-p.svg)
+
+![Tres escenas de Phineas y Ferb: el elenco, los hermanos levantando a Perry y los tres juntos](./assets/profile/phineas-ferb-tres-escenas.webp)
 
 **Desarrollo full stack · Ingeniería de datos · Machine learning**
 
