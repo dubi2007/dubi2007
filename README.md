@@ -34,7 +34,7 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
 
 ### Portafolio en cifras
 
-<img src="./assets/ossinsight/portafolio-en-cifras.svg" width="960" alt="85 commits en cinco repositorios consultados; 8 406 líneas cambiadas en Faynshteyn; 6 proyectos destacados.">
+<img src="./assets/ossinsight/portafolio-en-cifras-grafito.svg" width="960" alt="85 commits en cinco repositorios consultados; 8 406 líneas cambiadas en Faynshteyn; 6 proyectos destacados.">
 
 <sub>Commits del historial consultado; cambios de líneas según la <a href="https://github.com/dubi2007/banca_abogados/compare/0c5a5788eea936d1078226152dc9e0cfeb90e2fe...1e32cd8fbc9fc1abfedad5e6c74fe878f7235997">comparación de Faynshteyn</a>.</sub>
 
