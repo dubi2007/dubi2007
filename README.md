@@ -8,9 +8,9 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
 
 [![Portafolio web](./assets/profile/portfolio-link.svg)](https://dubi2007.github.io/portafolio/) · [![LinkedIn](./assets/profile/linkedin-link.svg)](https://www.linkedin.com/in/jackinga/) · [![Proyectos](./assets/profile/projects-link.svg)](#proyectos) · [![Stack técnico](./assets/profile/stack-link.svg)](#stack-técnico) · [![Repositorios](./assets/profile/repositories-link.svg)](https://github.com/dubi2007?tab=repositories)
 
-## Proyectos
+## Proyectos <img src="./assets/profile/perry-footprints.svg" width="29" height="17" alt="">
 
-### Software
+### Software <img src="./assets/profile/perry-footprints.svg" width="29" height="17" alt="">
 
 <table width="100%">
   <tr>
@@ -32,13 +32,13 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
   </tr>
 </table>
 
-### Portafolio en cifras
+### Portafolio en cifras <img src="./assets/profile/perry-footprints.svg" width="29" height="17" alt="">
 
 <img src="./assets/ossinsight/portafolio-en-cifras-grafito.svg" width="960" alt="85 commits en cinco repositorios consultados; 8 406 líneas cambiadas en Faynshteyn; 6 proyectos destacados.">
 
 <sub>Commits del historial consultado; cambios de líneas según la <a href="https://github.com/dubi2007/banca_abogados/compare/0c5a5788eea936d1078226152dc9e0cfeb90e2fe...1e32cd8fbc9fc1abfedad5e6c74fe878f7235997">comparación de Faynshteyn</a>.</sub>
 
-### Datos y machine learning
+### Datos y machine learning <img src="./assets/profile/perry-footprints.svg" width="29" height="17" alt="">
 
 - **GlobalCargo** · Data warehouse académico en BigQuery. El flujo ELT validó **960 envíos** y **11 385 lecturas simuladas** y alimentó un tablero de **15 indicadores**. `SQL` · `BigQuery`
 - **[BERT Brain Studio](https://github.com/dubi2007/sigea)** · Aplicación que muestra cómo BERT clasifica la prioridad de correos y permite explorar sus tokens y mapas de atención. `Python` · `Streamlit`
@@ -53,10 +53,10 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
   
   <sub>Simulación visual basada en el código, con series ilustrativas.</sub>
 
-## Stack técnico
+## Stack técnico <img src="./assets/profile/perry-footprints.svg" width="29" height="17" alt="">
 
 
-### 01 · Machine Learning y análisis
+### 01 · Machine Learning y análisis <img src="./assets/profile/perry-footprints.svg" width="29" height="17" alt="">
 
 <img height="36" src="https://skillicons.dev/icons?i=py,r,pytorch,sklearn&theme=dark&perline=7" alt="Python, R, PyTorch, scikit-learn">
 
@@ -66,7 +66,7 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
 
 ---
 
-### 02 · Bases de datos e ingeniería de datos
+### 02 · Bases de datos e ingeniería de datos <img src="./assets/profile/perry-footprints.svg" width="29" height="17" alt="">
 
 <img height="36" src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,gcp&theme=dark&perline=7" alt="PostgreSQL, MySQL, SQLite, Supabase y Google Cloud">
 
@@ -76,7 +76,7 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
 
 ---
 
-### 03 · Desarrollo web
+### 03 · Desarrollo web <img src="./assets/profile/perry-footprints.svg" width="29" height="17" alt="">
 
 <img height="36" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind&theme=dark&perline=7" alt="TypeScript, JavaScript, React, Next.js, Node.js y Tailwind CSS">
 
