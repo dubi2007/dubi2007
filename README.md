@@ -4,31 +4,7 @@
 
 Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gusta construir el recorrido completo: desde la aplicación que recoge los datos hasta el tablero o modelo que los convierte en algo útil.
 
-[Actividad](#actividad-de-github--28-días) · [Proyectos](#proyectos) · [Stack técnico](#stack-técnico) · [Repositorios](https://github.com/dubi2007?tab=repositories)
-
-## Actividad de GitHub · 28 días
-
-<img src="./assets/radar-repositorios.svg" width="960" alt="Radar de repositorios: actividad semanal, actividad por proyecto, líneas cambiadas, pull requests, colaboración, historial, estado de verificaciones y disponibilidad de datos geográficos. El detalle está disponible debajo.">
-
-<details>
-<summary><strong>Ver datos y fuentes del radar</strong></summary>
-
-| Proyecto | Commits en el historial consultado | Último movimiento del período |
-| :-- | --: | :-- |
-| [Faynshteyn Jurídico](https://github.com/dubi2007/banca_abogados) | 22 | 12 dic · [último commit](https://github.com/dubi2007/banca_abogados/commit/1e32cd8fbc9fc1abfedad5e6c74fe878f7235997) |
-| [MPB Consultoría](https://github.com/dubi2007/mpb-consultoria-platform) | 0 | Sin commits en el período |
-| [Notas App](https://github.com/dubi2007/notap-app) | 0 | Sin commits en el período |
-| [BERT Brain Studio](https://github.com/dubi2007/sigea) | 0 | Sin commits en el período |
-| [Energy Price Intelligence](https://github.com/dubi2007/proyecto_r) | 0 | Sin commits en el período |
-
-- **Ritmo:** 4 días con commits en las ramas consultadas. La semana con más actividad fue del **30 de noviembre al 6 de diciembre** (7 commits). El volumen no mide por sí solo la productividad ni la calidad.
-- **Pull requests:** GitHub muestra dos fusiones en Faynshteyn: [#1, navegación y contenido](https://github.com/dubi2007/banca_abogados/pull/1) el 18 de noviembre y [#2, inicio y webmail](https://github.com/dubi2007/banca_abogados/pull/2) el 12 de diciembre. Primer registro → fusión: **18 nov → 18 nov** (#1) y **1 dic → 12 dic** (#2). GitHub muestra **dos verificaciones correctas en cada PR**. Las fusiones se verificaron por separado; no se suman a los commits de la gráfica.
-- **Contribuidores:** 1 cuenta autora enlazada por GitHub en los 22 commits revisados. No hay datos geográficos públicos suficientes para un mapa.
-- **Cambios de líneas:** **+7 841 / −565** en **76 archivos**, según la [comparación entre versiones del 20 de noviembre y el 12 de diciembre](https://github.com/dubi2007/banca_abogados/compare/0c5a5788eea936d1078226152dc9e0cfeb90e2fe...1e32cd8fbc9fc1abfedad5e6c74fe878f7235997). Incluye código, configuración y documentación; no es la suma de los diffs de cada commit.
-
-*Fuente: historial público de los cinco repositorios enlazados. Corte al 13 de diciembre de 2026, hora Lima. GlobalCargo se muestra como proyecto académico, pero no tiene un repositorio público vinculado para este análisis. Esta vista no mide disponibilidad ni velocidad del sitio. Diseño inspirado en [OSS Insight](https://ossinsight.io/docs/about), con datos consultados directamente en GitHub.*
-
-</details>
+[Proyectos](#proyectos) · [Stack técnico](#stack-técnico) · [Actividad](#actividad-de-github--28-días) · [Repositorios](https://github.com/dubi2007?tab=repositories)
 
 ## Proyectos
 
@@ -61,3 +37,27 @@ Node.js · ASP.NET · Supabase · PostgreSQL · MySQL · SQL Server · SQLite
 **Datos, BI y nube**  
 ![Google Cloud, scikit-learn, Vercel y Git](https://skillicons.dev/icons?i=gcp,sklearn,vercel,git&theme=dark&perline=7)  
 BigQuery · Power BI · Power Query · pandas · scikit-learn · Streamlit · Shiny · Google Cloud · Vercel · Git
+
+## Actividad de GitHub · 28 días
+
+<img src="./assets/radar-repositorios.svg" width="960" alt="Radar de repositorios: actividad semanal, actividad por proyecto, líneas cambiadas, pull requests, colaboración, historial, estado de verificaciones y disponibilidad de datos geográficos. El detalle está disponible debajo.">
+
+<details>
+<summary><strong>Ver datos y fuentes del radar</strong></summary>
+
+| Proyecto | Commits en el historial consultado | Último movimiento del período |
+| :-- | --: | :-- |
+| [Faynshteyn Jurídico](https://github.com/dubi2007/banca_abogados) | 22 | 12 dic · [último commit](https://github.com/dubi2007/banca_abogados/commit/1e32cd8fbc9fc1abfedad5e6c74fe878f7235997) |
+| [MPB Consultoría](https://github.com/dubi2007/mpb-consultoria-platform) | 0 | Sin commits en el período |
+| [Notas App](https://github.com/dubi2007/notap-app) | 0 | Sin commits en el período |
+| [BERT Brain Studio](https://github.com/dubi2007/sigea) | 0 | Sin commits en el período |
+| [Energy Price Intelligence](https://github.com/dubi2007/proyecto_r) | 0 | Sin commits en el período |
+
+- **Ritmo:** 4 días con commits en las ramas consultadas. La semana con más actividad fue del **30 de noviembre al 6 de diciembre** (7 commits). El volumen no mide por sí solo la productividad ni la calidad.
+- **Pull requests:** GitHub muestra dos fusiones en Faynshteyn: [#1, navegación y contenido](https://github.com/dubi2007/banca_abogados/pull/1) el 18 de noviembre y [#2, inicio y webmail](https://github.com/dubi2007/banca_abogados/pull/2) el 12 de diciembre. Primer registro → fusión: **18 nov → 18 nov** (#1) y **1 dic → 12 dic** (#2). GitHub muestra **dos verificaciones correctas en cada PR**. Las fusiones se verificaron por separado; no se suman a los commits de la gráfica.
+- **Contribuidores:** 1 cuenta autora enlazada por GitHub en los 22 commits revisados. No hay datos geográficos públicos suficientes para un mapa.
+- **Cambios de líneas:** **+7 841 / −565** en **76 archivos**, según la [comparación entre versiones del 20 de noviembre y el 12 de diciembre](https://github.com/dubi2007/banca_abogados/compare/0c5a5788eea936d1078226152dc9e0cfeb90e2fe...1e32cd8fbc9fc1abfedad5e6c74fe878f7235997). Incluye código, configuración y documentación; no es la suma de los diffs de cada commit.
+
+*Fuente: historial público de los cinco repositorios enlazados. Corte al 13 de diciembre de 2026, hora Lima. GlobalCargo se muestra como proyecto académico, pero no tiene un repositorio público vinculado para este análisis. Esta vista no mide disponibilidad ni velocidad del sitio. Diseño inspirado en [OSS Insight](https://ossinsight.io/docs/about), con datos consultados directamente en GitHub.*
+
+</details>
