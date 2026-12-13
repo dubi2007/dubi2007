@@ -25,9 +25,15 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
 - **GlobalCargo** · Data warehouse académico en BigQuery. El flujo ELT validó **960 envíos** y **11 385 lecturas simuladas** y alimentó un tablero de **15 indicadores**. `SQL` · `BigQuery`
 - **[BERT Brain Studio](https://github.com/dubi2007/sigea)** · Aplicación que muestra cómo BERT clasifica la prioridad de correos y permite explorar sus tokens y mapas de atención. `Python` · `Streamlit`
 
-  [![Ilustración de BERT Brain Studio: correo, tokens, mapa de atención y red de activaciones](./assets/projects/bert-brain-studio.png)](https://github.com/dubi2007/sigea)
+  [![Simulación de la pantalla Analizar Correo en SIGEA](./assets/projects/sigea-demo.svg)](https://github.com/dubi2007/sigea/blob/main/app.py)
+  
+  <sub>Simulación visual basada en el código; no es una salida real del modelo.</sub>
 
 - **[Energy Price Intelligence](https://github.com/dubi2007/proyecto_r)** · Modelos de precio y consumo eléctrico, con un tablero para explorar tendencias y escenarios. `R` · `Shiny`
+
+  [![Simulación del pronóstico de consumo y gasto del tablero Shiny](./assets/projects/energy-price-demo.svg)](https://github.com/dubi2007/proyecto_r/blob/main/src/app_geo.R)
+  
+  <sub>Simulación visual basada en el código, con series ilustrativas.</sub>
 
 ## Stack técnico
 
