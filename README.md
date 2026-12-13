@@ -1,14 +1,18 @@
-# Jack Inga
+<div align="center">
 
-**Desarrollo full stack · Ingeniería de datos · Machine learning**
+<img src="./assets/profile-banner.svg" width="960" alt="Jack Inga | Desarrollo full stack, ingeniería de datos y machine learning">
+
+</div>
 
 Estudiante de Ingeniería de Software en UTP y de Ciencia de Datos e Inteligencia Artificial en SENATI. Desarrollo aplicaciones web y móviles, flujos de datos en SQL y herramientas para explorar modelos de machine learning.
 
 [Proyectos destacados](#proyectos-destacados) · [Lenguajes y herramientas](#lenguajes-y-herramientas) · [Repositorios públicos](https://github.com/dubi2007?tab=repositories)
 
+---
+
 ## Proyectos destacados
 
-### Desarrollo full stack
+### 01 · Desarrollo full stack
 
 **[MPB Consultoría](https://github.com/dubi2007/mpb-consultoria-platform)**  
 Plataforma de formación y comercio electrónico para gestionar cursos, libros digitales y membresías. Incluye catálogo, carrito, autenticación, panel de administración y un flujo de pagos con Mercado Pago.  
@@ -22,7 +26,7 @@ Sitio institucional bilingüe con páginas de especialidades, directorio filtrab
 Cliente móvil para consultar notas y autorizar sesiones web mediante códigos QR.  
 `React Native` · `Expo` · `TypeScript` · `Supabase`
 
-### Ingeniería de datos y machine learning
+### 02 · Ingeniería de datos y machine learning
 
 **GlobalCargo | Data warehouse logístico** · Proyecto académico  
 Flujo ELT en tres proyectos de BigQuery: recepción, limpieza y publicación. Los controles conciliaron **960 envíos** y **11 385 lecturas simuladas**, con deduplicación y registro de rechazos. El modelo dimensional alimenta un tablero de **15 indicadores**.  
@@ -35,6 +39,8 @@ Aplicación en Streamlit para explorar la predicción de prioridad de correos co
 **[Energy Price Intelligence](https://github.com/dubi2007/proyecto_r) | Analítica energética**  
 Modelos de precio y consumo eléctrico con Lasso y Random Forest, y un tablero interactivo para explorar tendencias y escenarios.  
 `R` · `Shiny` · `Lasso` · `Random Forest`
+
+---
 
 ## Lenguajes y herramientas
 
