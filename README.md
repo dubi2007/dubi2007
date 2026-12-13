@@ -8,10 +8,10 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
 
 ## Actividad de GitHub · 28 días
 
-<img src="./assets/actividad-28-dias.svg" width="960" alt="Actividad del 16 de noviembre al 13 de diciembre: 4, 6, 7 y 5 commits por semana. Los 22 commits del historial consultado corresponden a Faynshteyn Jurídico. Dos pull requests fusionados verificados por separado.">
+<img src="./assets/radar-repositorios.svg" width="960" alt="Radar de repositorios: actividad semanal, actividad por proyecto, líneas cambiadas, pull requests, colaboración e historial de 28 días. El detalle está disponible debajo.">
 
 <details>
-<summary><strong>Ver historial, colaboración y cambios por proyecto</strong></summary>
+<summary><strong>Ver datos y fuentes del radar</strong></summary>
 
 | Proyecto | Commits en el historial consultado | Último movimiento del período |
 | :-- | --: | :-- |
@@ -26,7 +26,7 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
 - **Contribuidores:** 1 cuenta autora enlazada por GitHub en los 22 commits revisados. No hay datos geográficos públicos suficientes para un mapa.
 - **Cambios de líneas:** **+7 841 / −565** en **76 archivos**, según la [comparación entre versiones del 20 de noviembre y el 12 de diciembre](https://github.com/dubi2007/banca_abogados/compare/0c5a5788eea936d1078226152dc9e0cfeb90e2fe...1e32cd8fbc9fc1abfedad5e6c74fe878f7235997). Incluye código, configuración y documentación; no es la suma de los diffs de cada commit.
 
-*Fuente: historial público de los cinco repositorios enlazados. Corte al 13 de diciembre de 2026, hora Lima. GlobalCargo se muestra como proyecto académico, pero no tiene un repositorio público vinculado para este análisis. Esta vista no mide disponibilidad ni velocidad del sitio.*
+*Fuente: historial público de los cinco repositorios enlazados. Corte al 13 de diciembre de 2026, hora Lima. GlobalCargo se muestra como proyecto académico, pero no tiene un repositorio público vinculado para este análisis. Esta vista no mide disponibilidad ni velocidad del sitio. Diseño inspirado en [OSS Insight](https://ossinsight.io/docs/about), con datos consultados directamente en GitHub.*
 
 </details>
 
