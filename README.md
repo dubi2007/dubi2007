@@ -1,6 +1,6 @@
 
 
-![Portada de Jack Inga con Perry el ornitorrinco, alias Agente P](./assets/profile/profile-cover-agente-p.svg)
+![Portada de Jack Inga con Perry y las siluetas de Phineas y Ferb](./assets/profile/profile-cover-danville.svg)
 
 **Desarrollo full stack · Ingeniería de datos · Machine learning**
 
