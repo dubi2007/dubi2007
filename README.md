@@ -8,7 +8,7 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
 
 ## Actividad de GitHub · 28 días
 
-<img src="./assets/radar-repositorios.svg" width="960" alt="Radar de repositorios: actividad semanal, actividad por proyecto, líneas cambiadas, pull requests, colaboración e historial de 28 días. El detalle está disponible debajo.">
+<img src="./assets/radar-repositorios.svg" width="960" alt="Radar de repositorios: actividad semanal, actividad por proyecto, líneas cambiadas, pull requests, colaboración, historial, estado de verificaciones y disponibilidad de datos geográficos. El detalle está disponible debajo.">
 
 <details>
 <summary><strong>Ver datos y fuentes del radar</strong></summary>
@@ -22,7 +22,7 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
 | [Energy Price Intelligence](https://github.com/dubi2007/proyecto_r) | 0 | Sin commits en el período |
 
 - **Ritmo:** 4 días con commits en las ramas consultadas. La semana con más actividad fue del **30 de noviembre al 6 de diciembre** (7 commits). El volumen no mide por sí solo la productividad ni la calidad.
-- **Pull requests:** GitHub muestra dos fusiones en Faynshteyn: [#1, navegación y contenido](https://github.com/dubi2007/banca_abogados/pull/1) el 18 de noviembre y [#2, inicio y webmail](https://github.com/dubi2007/banca_abogados/pull/2) el 12 de diciembre. Se verificaron por separado; no se suman a los commits de la gráfica.
+- **Pull requests:** GitHub muestra dos fusiones en Faynshteyn: [#1, navegación y contenido](https://github.com/dubi2007/banca_abogados/pull/1) el 18 de noviembre y [#2, inicio y webmail](https://github.com/dubi2007/banca_abogados/pull/2) el 12 de diciembre. Primer registro → fusión: **18 nov → 18 nov** (#1) y **1 dic → 12 dic** (#2). GitHub muestra **dos verificaciones correctas en cada PR**. Las fusiones se verificaron por separado; no se suman a los commits de la gráfica.
 - **Contribuidores:** 1 cuenta autora enlazada por GitHub en los 22 commits revisados. No hay datos geográficos públicos suficientes para un mapa.
 - **Cambios de líneas:** **+7 841 / −565** en **76 archivos**, según la [comparación entre versiones del 20 de noviembre y el 12 de diciembre](https://github.com/dubi2007/banca_abogados/compare/0c5a5788eea936d1078226152dc9e0cfeb90e2fe...1e32cd8fbc9fc1abfedad5e6c74fe878f7235997). Incluye código, configuración y documentación; no es la suma de los diffs de cada commit.
 
