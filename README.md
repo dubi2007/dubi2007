@@ -4,7 +4,7 @@
 
 Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gusta construir el recorrido completo: desde la aplicación que recoge los datos hasta el tablero o modelo que los convierte en algo útil.
 
-[**Portafolio web ↗**](https://dubi2007.github.io/portafolio/) · [Proyectos](#proyectos) · [Stack técnico](#stack-técnico) · [Repositorios](https://github.com/dubi2007?tab=repositories)
+[**Portafolio web ↗**](https://dubi2007.github.io/portafolio/) · [LinkedIn ↗](https://www.linkedin.com/in/jackinga/) · [Proyectos](#proyectos) · [Stack técnico](#stack-técnico) · [Repositorios](https://github.com/dubi2007?tab=repositories)
 
 ## Proyectos
 
