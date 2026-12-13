@@ -2,13 +2,14 @@
 
 ![Portada de Jack Inga con Perry, el Agente P](./assets/profile/profile-cover-agente-p.svg)
 
-![Tres escenas de Phineas y Ferb: el elenco, los hermanos levantando a Perry y los tres juntos](./assets/profile/phineas-ferb-tres-escenas.webp)
-
 **Desarrollo full stack · Ingeniería de datos · Machine learning**
 
 Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gusta construir el recorrido completo: desde la aplicación que recoge los datos hasta el tablero o modelo que los convierte en algo útil.
 
 [![Portafolio web](./assets/profile/portfolio-link.svg)](https://dubi2007.github.io/portafolio/) · [![LinkedIn](./assets/profile/linkedin-link.svg)](https://www.linkedin.com/in/jackinga/) · [![Proyectos](./assets/profile/projects-link.svg)](#proyectos) · [![Stack técnico](./assets/profile/stack-link.svg)](#stack-técnico) · [![Repositorios](./assets/profile/repositories-link.svg)](https://github.com/dubi2007?tab=repositories)
+
+![Tres escenas de Phineas y Ferb: el elenco, los hermanos levantando a Perry y los tres juntos](./assets/profile/phineas-ferb-tres-escenas.webp)
+
 
 ## Proyectos <img src="./assets/profile/perry-footprints.svg" width="29" height="17" alt="">
 
