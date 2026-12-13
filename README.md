@@ -1,6 +1,6 @@
 
 
-![Portada de Jack Inga con Perry el ornitorrinco](./assets/profile/profile-cover-perry.svg)
+![Portada de Jack Inga con Perry el ornitorrinco, alias Agente P](./assets/profile/profile-cover-agente-p.svg)
 
 **Desarrollo full stack · Ingeniería de datos · Machine learning**
 
