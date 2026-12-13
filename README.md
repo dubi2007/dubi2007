@@ -37,6 +37,11 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
 
 ## Stack técnico
 
+<img src="./assets/profile-stack.svg" width="960" alt="Stack técnico. Machine Learning y análisis como foco principal, seguido de bases de datos e ingeniería de datos, y desarrollo web.">
+
+<details>
+<summary><strong>Ver todas las herramientas y tecnologías</strong></summary>
+
 ### Machine Learning y análisis
 
 ![Python, R, PyTorch, scikit-learn](https://skillicons.dev/icons?i=py,r,pytorch,sklearn&theme=dark&perline=7)
@@ -59,3 +64,5 @@ Estudio Ingeniería de Software en UTP y Ciencia de Datos e IA en SENATI. Me gus
 - **Interfaz y despliegue:** HTML, CSS, Tailwind CSS, Git y Vercel.
 
 <sub>También he trabajado con Java, Kotlin, C#, SAS, Astro, React Native, Expo, Jetpack Compose y ASP.NET.</sub>
+
+</details>
